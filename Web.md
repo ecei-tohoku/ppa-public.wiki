@@ -65,12 +65,13 @@ Webサイトを更新する方法として，以下の2つがある．
 
 以下，例として学生への告知を`index.md`に追加する場合について説明する．
 
-1. まず，[gh-pagesブランチ](https://github.com/ecei-tohoku/ppa/tree/gh-pages)にアクセスし，`index.md`ファイルをクリックする．
-2. その後，画面右上の鉛筆アイコン(Edit this fileと表示される)を選択する．
+まず，[gh-pagesブランチ](https://github.com/ecei-tohoku/ppa/tree/gh-pages)にアクセスし，`index.md`ファイルをクリックする．
+
+その後，画面右上の鉛筆アイコン(Edit this fileと表示される)を選択する．
 
 ![index.mdの編集](images/edit_index.png)
 
-3. 編集をした後，変更点を記述し，`Commit Changes`をクリック
+編集をした後，変更点を記述し，`Commit Changes`をクリック
 
 ![commit changes](images/commit_changes.png)
 

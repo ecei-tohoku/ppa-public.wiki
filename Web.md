@@ -34,3 +34,44 @@ Configuration file: C:/Users/okazaki/projects/ppa/_config.yml
 ```
 
 このように表示されたら，ウェブブラウザから[http://localhost:4000/ppa/](http://localhost:4000/ppa/)にアクセスすると，ローカル環境で動作しているWebサイトを確認できる．
+
+## Webサイト更新の方法
+
+Webサイトを更新する方法として，以下の2つがある．
+
+1. ローカルに`git clone`してきたファイル群を編集し，`gh-pages`ブランチにpushする
+2. GitHub上で直接gh-pagesブランチのファイル郡を編集する
+
+以下，それぞれについて述べる．
+
+### 1. ローカルで編集し`gh-pages`ブランチにpushする場合
+
+まずJekyllのディレクトリ構成を知っておく必要がある．
+これについては，[Jekyllの公式ページ](https://jekyllrb.com/docs/structure/)に詳しく述べられているため，まずはそちらを参照されたい．
+
+本講義のWebサイトも基本的には同じディレクトリによって構成されているが，一部新しく加えられたものが存在する．(例: `images`, `kadai1`, `tips` など)
+`images`はWebサイト上で使用する画像ファイルをまとめたディレクトリだが，`kadai1`や`tips`には，WebサイトのページになるMarkdown形式のファイルが保存されている．
+
+これらのディレクトリに保存したMarkdownファイルは，`_data`ディレクトリ内の`*.yml`ファイルを編集することで反映させることができる．(例えば，`menu.yml`内に記述すれば，メニューバーにそのページへのリンクが反映される)
+
+ディレクトリ構成に従ってファイルを編集したら，`jekyll serve --basename ""`を実行し，編集が正しく反映されていることを確認後，`gh-pages`ブランチにpushすれば良い．
+
+### 2. GitHub上で直接ファイル郡を編集する場合
+
+基本的には上で述べた方法でWebサイトを更新すれば良いのだが，これは少々煩雑なやり方であることは否めない．
+一部のファイルに数行の追加・修正を行いたい場合など，もっと手軽に更新したい場合もあるだろう．(例: 学生への短い告知や注意などを追加したい)
+
+その場合，この方法を利用すると良い．
+
+以下，例として学生への告知を`index.md`に追加する場合について説明する．
+
+1. まず，[gh-pagesブランチ](https://github.com/ecei-tohoku/ppa/tree/gh-pages)にアクセスし，`index.md`ファイルをクリックする．
+2. その後，画面右上の鉛筆アイコン(Edit this fileと表示される)を選択する．
+
+![index.mdの編集](images/edit_index.png)
+
+3. 編集をした後，変更点を記述し，`Commit Changes`をクリック
+
+![commit changes](images/commit_changes.png)
+
+以上で編集がWebサイトに反映される．

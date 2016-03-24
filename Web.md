@@ -15,7 +15,7 @@ ruby 2.2.4p230 (2015-12-16 revision 53155) [i386-mingw32]
 
 C:\Users\okazaki>gem install jekyll
 ```
-
+jekyllをインストール後，gh-pagesブランチを`git clone`すれば，Webサイトのコンテンツがローカル環境で扱えるようになる．
 ```
 C:\Users\okazaki>cd projects\ppa
 C:\Users\okazaki\projects\ppa>jekyll serve

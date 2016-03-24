@@ -94,9 +94,4 @@ Webサイトを更新する方法として，以下の2つがある．
 
 例: 
 
-> ---
-> layout: post
-> title:  "Hello, world!"
-> date:   2016-03-14 22:21:29 +0900
-> ---
-> Hello, World!
+![Example of md file](images/example_md.png)

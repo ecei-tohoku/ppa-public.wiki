@@ -35,3 +35,7 @@ Asigneeには，Issueに対応すべき担当者を指定します．例えば�
 
 + 学生の個人情報に関わる事柄
 + ECEIのセキュリティ
+
+## Markdown記法
+
+Markdown記法については，[Markdown記法 チートシート](http://qiita.com/Qiita/items/c686397e4a0f4f11683d)を参照するとよいと思います．

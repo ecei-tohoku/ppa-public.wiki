@@ -3,7 +3,7 @@
 + `kogitanto@ecei.tohoku.ac.jp`
 + `jokyo@ecei.tohoku.ac.jp`
 
-送信者が青葉山在住の場合は，通研の助教の先生向けのML（jokyo@ml.riec.tohoku.ac.jp）への投稿権限がないため，通研の総務係`somu@riec.tohoku.ac.jp`を通して転送してもらう．
+送信者が青葉山在住の場合は，通研の助教の先生向けのML（`jokyo@ml.riec.tohoku.ac.jp`）への投稿権限がないため，通研の総務係`somu@riec.tohoku.ac.jp`を通して転送してもらう．
 
 ```
 Subject: プログラミング演習AのTA募集（3/29締切）

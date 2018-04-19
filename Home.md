@@ -15,7 +15,7 @@
 # メンバー
 
 + [教員](https://github.com/orgs/ecei-tohoku/teams/ppa-staff)
-+ [TA](https://github.com/orgs/ecei-tohoku/teams/ppa-ta-2017)
++ [TA](https://github.com/orgs/ecei-tohoku/teams/ppa-ta-2018)
 
 ※ プロフィールにお名前を入力しておいて頂けると助かります．
 

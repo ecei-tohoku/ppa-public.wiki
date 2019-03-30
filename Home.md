@@ -1,6 +1,6 @@
 ## 公開用ウェブサイト関連
 + [プログラミング演習Aウェブサイト](http://ecei-tohoku.github.io/ppa/)
-+ [自動採点システム](https://www.cl.ecei.tohoku.ac.jp/ppa/)（学内限定アクセス）
++ [自動採点システム](http://localweb.ecei.tohoku.ac.jp/ppa/)（学内限定アクセス: 2019年度から計算機室のサーバに移行）
 + [ウェブサイトのソースコード（gh-pagesブランチ）](https://github.com/ecei-tohoku/ppa/tree/gh-pages)
 + [自動採点システムのソースコード](https://github.com/ecei-tohoku/ppa)
 
@@ -15,7 +15,7 @@
 # メンバー
 
 + [教員](https://github.com/orgs/ecei-tohoku/teams/ppa-staff)
-+ [TA](https://github.com/orgs/ecei-tohoku/teams/ppa-ta-2018)
++ [TA](https://github.com/orgs/ecei-tohoku/teams/ppa-ta-2019)
 
 ※ プロフィールにお名前を入力しておいて頂けると助かります．
 

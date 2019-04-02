@@ -13,3 +13,12 @@ kitayama           | enshu20 | 	SJYs38yi
 koya_watanabe      | enshu21 | 	YvT8cA4x
 yuki.tsushima.q2   | enshu22 | 	83yUwAWd
 yu.jiyao.q1        | enshu23 |	Z6W3qkXb
+
+# 必要な作業
+上記アカウント名とPWは，
+　1，計算機室のマシン (学内限定：ssh -l enshu00 localweb.ecei.tohoku.ac.jp)
+　2，自動採点システム (学内限定：http://localweb.ecei.tohoku.ac.jp/ppa/)
+の二つの環境でのアカウントとPWになります．
+それぞれ，ログインして，PWの変更をしてください．
+
+受講学生にも注意として伝えることですが，

@@ -21,6 +21,6 @@
 + 修正可能な問題に関しては、対応可能期間であれば、減点した項目をもう一度見直す。終わったら「スコア確定」ボタンを押す。
 + FY2020は、Slackでも「確認依頼」「確認完了」のやりとりを行なっていたが、FY2021は各TAにやり方は任せる。
 + 問題毎の採点項目は以下のとおり：
-+ [課題１]()
-+ [課題２]()
-+ [課題３]()
++ [課題１](https://github.com/ecei-tohoku/ppa/wiki/%E8%AA%B2%E9%A1%8C%EF%BC%91%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
++ [課題２](https://github.com/ecei-tohoku/ppa/wiki/%E8%AA%B2%E9%A1%8C%EF%BC%92%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
++ [課題３](https://github.com/ecei-tohoku/ppa/wiki/%E8%AA%B2%E9%A1%8C%EF%BC%93%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)

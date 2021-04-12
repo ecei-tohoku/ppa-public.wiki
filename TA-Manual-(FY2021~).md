@@ -3,13 +3,11 @@
     - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## Google Classroom
-### 月曜日
-- https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
+- 月曜日: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
 
 ## Google Meet
-### 月曜日
-- meet (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm
-- meet (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr
+- 月曜日 (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm
+- 月曜日 (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr
 
 ## Google Drive
 - https://drive.google.com/drive/folders/1u6_BkAgFV31Vnr0-4uwPTSGE2D7_EPYa?usp=sharing

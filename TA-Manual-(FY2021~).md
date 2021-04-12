@@ -1,4 +1,6 @@
 # Link
+- 自動採点システム: https://eiwww.ecei.tohoku.ac.jp/ppa/login
+
 ## 月曜日
 - classroom: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
 - meet (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm

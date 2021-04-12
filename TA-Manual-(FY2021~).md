@@ -1,3 +1,13 @@
+# Link
+## 月曜日
+- classroom: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
+- meet (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm
+- meet (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr
+
+## 金曜日
+
+
+# .
 ## 時間割
 + 13:00\~14:30, 14:40\~16:10は受講生対応
 + 14:30\~14:40は必ず休憩

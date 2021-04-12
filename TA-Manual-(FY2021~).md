@@ -4,10 +4,13 @@
 
 ## Google Classroom
 - 月曜日: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
+- 金曜日: https://classroom.google.com/u/1/c/Mjc5Mzg2MDA2MDQ0
 
 ## Google Meet
 - 月曜日 (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm
 - 月曜日 (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr
+- 金曜日 (Cクラス): https://meet.google.com/lookup/dov-nuzf-xbg
+- 金曜日 (Dクラス): https://meet.google.com/lookup/xwx-dunq-fme
 
 ## Google Drive
 - https://drive.google.com/drive/folders/1u6_BkAgFV31Vnr0-4uwPTSGE2D7_EPYa?usp=sharing

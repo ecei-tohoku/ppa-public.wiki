@@ -1,5 +1,6 @@
 # Links
-- 自動採点システム: https://eiwww.ecei.tohoku.ac.jp/ppa/login
+## 自動採点システム
+- https://eiwww.ecei.tohoku.ac.jp/ppa/login
     - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## Google Classroom

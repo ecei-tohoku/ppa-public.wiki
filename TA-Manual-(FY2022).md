@@ -4,17 +4,17 @@
     - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## Google Classroom
-- 月曜日: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1
-- 金曜日: https://classroom.google.com/u/1/c/Mjc5Mzg2MDA2MDQ0
+- 月曜日: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1 (to be updated)
+- 金曜日: https://classroom.google.com/u/1/c/Mjc5Mzg2MDA2MDQ0 (to be updated)
 
 ## Google Meet
-- 月曜日 (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm
-- 月曜日 (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr
-- 金曜日 (Cクラス): https://meet.google.com/lookup/dov-nuzf-xbg
-- 金曜日 (Dクラス): https://meet.google.com/lookup/xwx-dunq-fme
+- 月曜日 (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm (to be updated)
+- 月曜日 (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr (to be updated)
+- 金曜日 (Cクラス): https://meet.google.com/lookup/dov-nuzf-xbg (to be updated)
+- 金曜日 (Dクラス): https://meet.google.com/lookup/xwx-dunq-fme (to be updated)
 
 ## Google Drive
-- https://drive.google.com/drive/folders/1u6_BkAgFV31Vnr0-4uwPTSGE2D7_EPYa?usp=sharing
+- https://drive.google.com/drive/folders/1u6_BkAgFV31Vnr0-4uwPTSGE2D7_EPYa?usp=sharing  (to be updated)
 
 ## Slack
 - TBW
@@ -22,9 +22,9 @@
 
 # 各課題のねらい・採点基準・模範解答
 
-+ [[課題1|課題1 (FY2021)]]
-+ [[課題2|課題2 (FY2021)]]
-+ [[課題3|課題3 (FY2021)]]
++ [[課題1|課題1 (FY2022)]]
++ [[課題2|課題2 (FY2022)]]
++ [[課題3|課題3 (FY2022)]]
 
 
 # TA のお仕事
@@ -52,9 +52,8 @@
 + DMについて：課題に関する質問DMには返信しない。その旨をあらかじめ受講生に伝えておいて、もし来たら一回目はチャンネルに流すように誘導し、二回目以降は返信しない。
 
 ## 課題採点
-+ 受講生が「確認依頼」ボタンを押した問題に対して採点する。該当する問題は自動採点システムの「進捗状況」で「確認✖RQ」となっている（学生には進捗状況は見れない）。
-+ 「確認✖RQ」を押すと、ADMINモードで受講生のエディターページに入れるので、少しスクロールダウンした所にある採点項目をチェックしていく。仕様・基準を満たしている場合はチェックボックスをチェック。チェックされていない場合は減点になり、受講生にもそれが見えるようになっている。
++ 受講生が「TAに提出」ボタンを押した問題に対して採点する。対象となるコードは自動採点システムの「進捗状況」で表示されるリンクから辿れる（学生には進捗状況は見れない）。
++ リンクを押すと、ADMINモードで受講生のエディターページに入れるので、横にある採点項目をチェックしていく。仕様・基準を満たしている場合はチェックボックスをチェック。チェックされていない場合は減点になり、採点後は受講生にもそれが見えるようになっている。
 + 採点が終わったら「スコア確定」ボタンを押す。
-+ 修正可能な問題に関しては、対応可能期間であれば、減点した項目をもう一度見直す。終わったら「スコア確定」ボタンを押す。
-+ FY2020は、Slackでも「確認依頼」「確認完了」のやりとりを行なっていたが、FY2021は各TAにやり方は任せる。
++ (TBD)修正可能な問題に関しては、対応可能期間であれば、減点した項目をもう一度見直す。終わったら「スコア確定」ボタンを押す。
 + 問題毎の採点項目は以下のとおり：

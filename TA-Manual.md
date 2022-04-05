@@ -1,23 +1,19 @@
 # 利用ツール
 ## 自動採点システム
-- https://eiwww.ecei.tohoku.ac.jp/ppa/login
+- https://www.ppa.riec.tohoku.ac.jp/ppa/login
     - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## Google Classroom
-- 月曜日: https://classroom.google.com/u/2/c/Mjc5Mzg4OTA4NTY1 (to be updated)
-- 金曜日: https://classroom.google.com/u/1/c/Mjc5Mzg2MDA2MDQ0 (to be updated)
+- 月曜日: https://classroom.google.com/c/NDY4NTQ0NjY5MjQ1
+- 金曜日: https://classroom.google.com/c/NDY4NTQ0NzkxNTEw
+　※FY2022から500名まで参加可能、ブレイクアウトルーム機能も追加された。
 
-## Google Meet
-- 月曜日 (Aクラス): https://meet.google.com/lookup/ccg-mrwy-prm (to be updated)
-- 月曜日 (Bクラス): https://meet.google.com/lookup/zok-dinz-ktr (to be updated)
-- 金曜日 (Cクラス): https://meet.google.com/lookup/dov-nuzf-xbg (to be updated)
-- 金曜日 (Dクラス): https://meet.google.com/lookup/xwx-dunq-fme (to be updated)
 
-## Google Drive
-- https://drive.google.com/drive/folders/1u6_BkAgFV31Vnr0-4uwPTSGE2D7_EPYa?usp=sharing  (to be updated)
+## Google Drive（教員・TAのみアクセス可能）
+- https://drive.google.com/drive/folders/130Nm9c69N3Nqh8GHLxAQSn4AOU8w1ZXd?usp=sharing
 
 ## Slack
-- TBW
+- https://ecei-ppa-2022.slack.com
 
 
 # 各課題のねらい・採点基準・模範解答
@@ -34,13 +30,14 @@
 
 # TA のお仕事
 ## 毎回の時間割
++ 演習14週＋翌週1週の計15週
 + 13:00\~17:00が公式の勤務時間
     + 13:00\~14:30, 14:40\~16:10は受講生対応
     + 14:30\~14:40は必ず休憩
     + 13:00\~16:00の間に来た質問のみ回答
     + 質問対応していない時間は採点に充てる
     + 16:10\~17:00は採点
-+ 採点時間の目安：18人×7問×2分÷5週 = 50.4分
++ 採点時間の目安：19人×5問×2分÷4週 = 48分
 
 ## シフト変更
 + 演習を欠席せざるを得ない場合は、違う曜日のTAと交渉して役割を交換する。
@@ -50,7 +47,7 @@
 + 問題以外の質問（言語についてなど）　→　教員~~に投げる~~が回答するのでほっといてよい
 + 時間外の質問　→　教員が担当（基本は課題担当教員、多くなってきたら他の２名がヘルプ）
 + 質問対応期間外の質問　→　質問対応期間がまだ来ていないこと、あるいは質問対応期間を過ぎていることを伝える
-+ 一つの質問で3~5分以上悩むようであれば、教員にヘルプを求めること
++ 一つの質問で3~5分以上悩むようであれば、教員にヘルプを求めること。
 + 対面実施であっても、質問はSlackに投げるよう徹底させる：教員との共有ができない、接触時間が長くなってしまう、TAの１人当たりの拘束時間が長くなり、かつ採点の時間が取れなくなってしまうので。
 + [質問フォーマット](http://ecei-tohoku.github.io/ppa/question.html)に沿っていない場合は、沿っていないと答えられないことを伝える。
 + 「どこでエラーが出ている／計算が間違っているか分からない」系の質問には、コメントアウトを用いたデバッグをさせて場所の絞り込みをさせる。
@@ -61,4 +58,4 @@
 + 受講生が「TAに提出」ボタンを押した問題に対して採点する。対象となるコードは自動採点システムの「進捗状況」で表示されるリンクから辿れる（学生には進捗状況は見れない）。
 + リンクを押すと、ADMINモードで受講生のエディターページに入れるので、横にある採点項目をチェックしていく。仕様・基準を満たしている場合はチェックボックスをチェック。チェックされていない場合は減点になり、採点後は受講生にもそれが見えるようになっている。
 + 採点が終わったら「スコア確定」ボタンを押す。
-+ (TBD)修正可能な問題に関しては、対応可能期間であれば、減点した項目をもう一度見直す。終わったら「スコア確定」ボタンを押す。
++ 修正可能な問題に関しては、対応可能期間に提出されていれば一度だけ修正可能で、減点した項目をもう一度見直す。終わったら「スコア確定」ボタンを押す。提出回数はシステムで記録してあるので、TA側で覚えておく必要はない。

@@ -6,7 +6,8 @@
 ## Google Classroom
 - 月曜日: https://classroom.google.com/c/NDY4NTQ0NjY5MjQ1
 - 金曜日: https://classroom.google.com/c/NDY4NTQ0NzkxNTEw
-　※FY2022から500名まで参加可能、ブレイクアウトルーム機能も追加された。
+
+※FY2022から500名まで参加可能、ブレイクアウトルーム機能も追加された。
 
 
 ## Google Drive（教員・TAのみアクセス可能）

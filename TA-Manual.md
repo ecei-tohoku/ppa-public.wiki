@@ -11,7 +11,7 @@
 
 
 ## Google Drive（教員・TAのみアクセス可能）
-- https://drive.google.com/drive/folders/130Nm9c69N3Nqh8GHLxAQSn4AOU8w1ZXd?usp=sharing
+- https://drive.google.com/drive/u/0/folders/0AOHOt2xQ0dh7Uk9PVA
 
 ## Slack
 - https://ecei-ppa-2022.slack.com

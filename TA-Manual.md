@@ -4,17 +4,17 @@
     - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## Google Classroom
-- 月曜日: https://classroom.google.com/c/NDY4NTQ0NjY5MjQ1
-- 金曜日: https://classroom.google.com/c/NDY4NTQ0NzkxNTEw
+- 月曜日: [https://classroom.google.com/c/NDY4NTQ0NjY5MjQ1](https://classroom.google.com/c/NDY4NTQ0NjY5MjQ1){:target="_blank"}
+- 金曜日: [https://classroom.google.com/c/NDY4NTQ0NzkxNTEw](https://classroom.google.com/c/NDY4NTQ0NzkxNTEw){:target="_blank"}
 
 ※FY2022から500名まで参加可能、ブレイクアウトルーム機能も追加された。
 
 
 ## Google Drive（教員・TAのみアクセス可能）
-- https://drive.google.com/drive/folders/130Nm9c69N3Nqh8GHLxAQSn4AOU8w1ZXd?usp=sharing
+- [https://drive.google.com/drive/folders/130Nm9c69N3Nqh8GHLxAQSn4AOU8w1ZXd?usp=sharing](https://drive.google.com/drive/folders/130Nm9c69N3Nqh8GHLxAQSn4AOU8w1ZXd?usp=sharing){:target="_blank"}
 
 ## Slack
-- https://ecei-ppa-2022.slack.com
+- [https://ecei-ppa-2022.slack.com](https://ecei-ppa-2022.slack.com){:target="_blank"}
 
 
 # 各課題のねらい・採点基準・模範解答
@@ -50,7 +50,7 @@
 + 質問対応期間外の質問　→　質問対応期間がまだ来ていないこと、あるいは質問対応期間を過ぎていることを伝える
 + 一つの質問で3~5分以上悩むようであれば、教員にヘルプを求めること。
 + 対面実施であっても、質問はSlackに投げるよう徹底させる：教員との共有ができない、接触時間が長くなってしまう、TAの１人当たりの拘束時間が長くなり、かつ採点の時間が取れなくなってしまうので。
-+ [質問フォーマット](http://ecei-tohoku.github.io/ppa/question.html)に沿っていない場合は、沿っていないと答えられないことを伝える。
++ [質問フォーマット](http://ecei-tohoku.github.io/ppa/question.html){:target="_blank"}に沿っていない場合は、沿っていないと答えられないことを伝える。
 + 「どこでエラーが出ている／計算が間違っているか分からない」系の質問には、コメントアウトを用いたデバッグをさせて場所の絞り込みをさせる。
 + ある程度複雑なコードを書く問題は、数ステップに問題を分割している。場合によっては前のステップで合格したコードを見るなどして、デバッグしやすくなっている（はず）。
 + DMについて：課題に関する質問DMには返信しない。その旨をあらかじめ受講生に伝えておいて、もし来たら一回目はチャンネルに流すように誘導し、二回目以降は返信しない。

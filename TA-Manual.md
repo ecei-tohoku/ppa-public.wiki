@@ -12,7 +12,7 @@
 
 ## Googleドライブ
 - 教員用：https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P
-- 教員・TA用：
+- 教員・TA用：https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link
 
 ## Slack
 - https://ecei-ppa-2023.slack.com

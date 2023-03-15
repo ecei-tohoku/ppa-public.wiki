@@ -5,7 +5,7 @@
 + [自動採点システムのソースコード](https://github.com/ecei-tohoku/ppa)
 
 ## 教員・TA向けの資料
-+ [マニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)
++ [TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)
 + [共有Googleドライブ（教員向け）](https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P)
 + 共有Googleドライブ（教員・TA）（そのうち作ります）
 + [Slackワークスペース](https://ecei-ppa-2023.slack.com/)
@@ -29,7 +29,7 @@
 ## TA
 + 演習中：質問対応，提出されたコードの採点
 + 演習後：提出されたコードの採点
-+ 詳細は[マニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)を参照
++ 詳細は[TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)を参照
 
 ## Webの更新方法
 

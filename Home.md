@@ -7,7 +7,7 @@
 ## 教員・TA向けの資料
 + [TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)
 + [共有Googleドライブ（教員向け）](https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P)
-+ 共有Googleドライブ（教員・TA）（そのうち作ります）
++ [共有Googleドライブ（教員・TA）](https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link)
 + [Slackワークスペース](https://ecei-ppa-2023.slack.com/)
 
 

@@ -1,8 +1,8 @@
 ## 公開用ウェブサイト関連
 + [プログラミング演習Aウェブサイト](http://ecei-tohoku.github.io/ppa/)
 + [自動採点システム](https://www.ppa.riec.tohoku.ac.jp/ppa/login)（学外からでもアクセス可: 2021年度から佐藤所有サーバに移行）
-+ [ウェブサイトのソースコード（gh-pages 2023ブランチ）](https://github.com/ecei-tohoku/ppa/tree/gh-pages-2023)
-+ [自動採点システムのソースコード](https://github.com/ecei-tohoku/ppa)
++ [ウェブサイトのソースコード（gh-pages-2023ブランチ）](https://github.com/ecei-tohoku/ppa/tree/gh-pages-2023)
++ [自動採点システムのソースコード（localweb2023ブランチ）](https://github.com/ecei-tohoku/ppa/tree/localweb2023)
 
 ## 教員・TA向けの資料
 + [TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)

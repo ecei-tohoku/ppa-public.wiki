@@ -1,3 +1,9 @@
+# 演習の進め方
++ 学生は各問題に対してコードを書き、自動採点システム上で動作確認をして、TAに提出する。
++ 大枠でつの課題があり、各課題６～７問、３～４週。
+来年度２年生および過年度生は、全員ノートPCを持っており、ノートPC持参が前提。
+プログラミング環境のインストールは不要で、Webブラウザ上の自動採点システムで完結する。
+
 # 利用ツール
 ## 自動採点システム
 - https://www.ppa.riec.tohoku.ac.jp/ppa/login
@@ -25,6 +31,10 @@
 + [[第5章|第5章 (FY2023)]]
 
 # TA のお仕事
+
+## 初めにやること
++ Slackワークスペースに登録：https://join.slack.com/t/ecei-ppa-2023/shared_invite/zt-1rdzg6692-u7Y7WvhADHaLsdy37NZAsQ
++ 学生向けガイダンス資料の確認（特に演習日程）：https://docs.google.com/presentation/d/1TRO31s5Qa3WQHvxhqgDUvfliSFdxgfjm/edit?usp=share_link&ouid=105030231936947572953&rtpof=true&sd=true
 
 ## 毎回の時間割
 + 演習14週＋翌週1週の計15週

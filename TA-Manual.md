@@ -5,29 +5,13 @@
 + 全員ノートPCを持っており、ノートPC持参が前提。
 + プログラミング環境のインストールは不要で、Webブラウザ上の自動採点システムで完結する。
 
-# 利用ツール
-## 自動採点システム
-- https://www.ppa.riec.tohoku.ac.jp/ppa/login
-    - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
-
-## Google Classroom
-- 月曜日: https://classroom.google.com/c/NTQzMDI4MzI4NzU4
-- 金曜日: https://classroom.google.com/c/NTQzMDI0NTExMTUx
-
-## Googleドライブ
-- 教員用：https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P
-- 教員・TA用：https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link
-
-## Slack
-- https://ecei-ppa-2023.slack.com
-
 # TA のお仕事
 
 ## 初回演習開始前にやること
-+ Slackワークスペースに登録：https://join.slack.com/t/ecei-ppa-2023/shared_invite/zt-1rdzg6692-u7Y7WvhADHaLsdy37NZAsQ
++ [Slackワークスペース](https://join.slack.com/t/ecei-ppa-2023/shared_invite/zt-1rdzg6692-u7Y7WvhADHaLsdy37NZAsQ)に登録
 + Slackの表示名は"m1_ta_佐藤昭"のように、自分の割り当たったチームに合わせて変更する。月金両方受け持つ人は、"mf1_ta_佐藤昭"のようにする。
-+ 学生向けガイダンス資料の確認（特に演習日程）：https://docs.google.com/presentation/d/1TRO31s5Qa3WQHvxhqgDUvfliSFdxgfjm/edit?usp=share_link&ouid=105030231936947572953&rtpof=true&sd=true
-+ 自動採点システムへのログイン、システムの動作確認、問題の確認と回答
++ [学生向けガイダンス資料](https://docs.google.com/presentation/d/1TRO31s5Qa3WQHvxhqgDUvfliSFdxgfjm/edit?usp=share_link&ouid=105030231936947572953&rtpof=true&sd=true)の確認（特に演習日程）：
++ 自動採点システムへのログイン、システムの動作確認、問題の確認と回答　※adminモードなので、学生には見えない問題も見えている。
 
 ## 概要
 + TA一人につき学生20人程度を割り当てて１チームとなり、TAはチーム内学生の質問対応とコードの採点を行なう。

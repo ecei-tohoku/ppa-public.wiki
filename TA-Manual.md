@@ -9,7 +9,6 @@
 
 ※Meetについて、FY2022から500名まで参加可能、ブレイクアウトルーム機能も追加された。
 
-
 ## Googleドライブ
 - 教員用：https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P
 - 教員・TA用：https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link
@@ -26,6 +25,7 @@
 + [[第5章|第5章 (FY2023)]]
 
 # TA のお仕事
+
 ## 毎回の時間割
 + 演習14週＋翌週1週の計15週
 + 13:00\~17:00が公式の勤務時間

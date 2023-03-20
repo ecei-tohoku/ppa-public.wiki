@@ -1,3 +1,9 @@
+# 曜日割り当て
+| 役職 | 月曜  | 金曜 |
+| ----- || ------------- | ------------- |
+| 准教授  | Content Cell  |  |
+| 助教  | Content Cell  |  |
+
 # 利用ツール
 ## 自動採点システム
 - https://www.ppa.riec.tohoku.ac.jp/ppa/login

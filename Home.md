@@ -18,6 +18,7 @@
 
 ## 教員・TA向け資料
 - [TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)
+- [教員マニュアル](https://github.com/ecei-tohoku/ppa/wiki/staff-Manual)
 - [Googleドライブ（教員用）](https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P)
 - [Googleドライブ（教員・TA用）](https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link)
 

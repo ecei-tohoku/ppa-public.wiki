@@ -17,8 +17,8 @@
 - 各チームの所属メンバーは 自動採点システム > 進捗状況 から確認
 
 ## 教員・TA向け資料
-- [TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)
-- [教員マニュアル](https://github.com/ecei-tohoku/ppa/wiki/staff-Manual)
+- [TAマニュアル](https://github.com/ecei-tohoku/ppa-public/wiki/TA-Manual)
+- [教員マニュアル](https://github.com/ecei-tohoku/ppa-public/wiki/staff-Manual)
 - [Googleドライブ（教員用）](https://drive.google.com/drive/folders/1eGym0-G6X2yWK1ec-0pqTwecHc86PF_P)
 - [Googleドライブ（教員・TA用）](https://drive.google.com/drive/folders/11GEBf29pvZ07m3Xfy8wJID7qJ2rM4eI7?usp=share_link)
 
@@ -31,7 +31,7 @@
 
 ## 公開用ウェブサイト関連
 - [プログラミング演習Aウェブサイト](http://ecei-tohoku.github.io/ppa/)
-- [ウェブサイトのソースコード（gh-pages-2023ブランチ）](https://github.com/ecei-tohoku/ppa/tree/gh-pages-2023)
+- [ウェブサイトのソースコード（gh-pages-2023ブランチ）](https://github.com/ecei-tohoku/ppa-public/tree/gh-pages-2023)
 - [自動採点システムのソースコード（localweb2023ブランチ）](https://github.com/ecei-tohoku/ppa/tree/localweb2023)
 
 
@@ -53,7 +53,7 @@
 ## TA
 + 演習中：質問対応，提出されたコードの採点
 + 演習後：提出されたコードの採点
-+ 詳細は[TAマニュアル](https://github.com/ecei-tohoku/ppa/wiki/TA-Manual)を参照
++ 詳細は[TAマニュアル](https://github.com/ecei-tohoku/ppa-public/wiki/TA-Manual)を参照
 
 ## Webの更新方法
 

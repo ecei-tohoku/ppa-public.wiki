@@ -8,7 +8,7 @@
 # TA のお仕事
 
 ## 初回演習開始前にやること
-+ [Slackワークスペース](https://join.slack.com/t/ecei-ppa-2023/shared_invite/zt-1rdzg6692-u7Y7WvhADHaLsdy37NZAsQ)に登録
++ Slackワークスペースに登録（リンクはメールで送ります）
 + Slackの表示名は"m1_ta_佐藤昭"のように、自分の割り当たったチームに合わせて変更する。月金両方受け持つ人は、"mf1_ta_佐藤昭"のようにする。
 + [学生向けガイダンス資料](https://docs.google.com/presentation/d/1TRO31s5Qa3WQHvxhqgDUvfliSFdxgfjm/edit?usp=share_link&ouid=105030231936947572953&rtpof=true&sd=true)の確認（特に演習日程）：
 + 自動採点システムへのログイン、システムの動作確認、問題の確認と回答　※adminモードなので、学生には見えない問題も見えている。

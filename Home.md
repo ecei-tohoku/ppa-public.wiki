@@ -68,4 +68,4 @@
 
 Markdown記法については，[Markdown記法 チートシート](http://qiita.com/Qiita/items/c686397e4a0f4f11683d)を参照するとよいと思います．
 
-## [昔のホーム](https://github.com/ecei-tohoku/ppa/wiki/old-home)
+## [昔のホーム](https://github.com/ecei-tohoku/ppa-public/wiki/old-home)
